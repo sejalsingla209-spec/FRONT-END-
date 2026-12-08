@@ -1,0 +1,33 @@
+ur project 
+ question 1 :- what is the project 
+ question 2 :- what is the use of project 
+ question 3 :- five functionalities of the project 
+ destructuring , search , sort , map , reduce , slice , filter , spread 
+ checklist: routing , notification , global state managemnet , database connection 
+
+ ans 1:-VIBE is an Event & Entertainment Booking Platform developed using React.js, JavaScript and CSS.
+ ans 2:- It helps users explore events, book tickets and manage their bookings online.
+ ans 3:- Event browsing
+Event searching
+Category filtering
+Ticket booking
+Payment and booking confirmation
+
+
+3   Destructuring:- Extracting values from arrays or objects.
+Search:- Finding a particular event.
+Sort:- Arranging events in order.
+Map	:- Creating a new array by modifying elements.
+Reduce:- Converting an array into a single value.
+Slice:- Extracting a portion of an array.
+Filter	:- Selecting elements based on conditions.
+Spread:- Expanding elements of an array or object.
+
+Project Checklist
+1. Routing: Navigating between different pages using React Router.
+
+2. Notification: Displaying messages like booking successful or payment successful.
+
+3. Global State Management: Sharing data between different components using Context API.
+
+4. Database Connection: Connecting the application with a database to store and retrieve data. Our Java version uses JDBC with MySQL.
